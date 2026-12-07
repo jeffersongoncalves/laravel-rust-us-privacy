@@ -2,6 +2,10 @@
 
 # Laravel Rust US Privacy
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-us-privacy?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-us-privacy/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-us-privacy/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-us-privacy/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-us-privacy?style=flat-square)](LICENSE.md)
+
 US state privacy laws core for [Laravel for Rust](https://laravel.com/rust), on the [laravel-rust-privacy](https://github.com/jeffersongoncalves/laravel-rust-privacy) engine. It covers Virginia, Colorado, Connecticut, Utah, Texas, Oregon, Montana, Iowa, Delaware, Nebraska, New Hampshire, New Jersey, Tennessee, Minnesota, Maryland, Indiana, Kentucky and Rhode Island:
 
 - personal and sensitive data, the kind of sensitive data, and whether a column is sold or used for targeted advertising or profiling, typed on each column;
