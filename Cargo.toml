@@ -1,0 +1,17 @@
+[package]
+name = "laravel-rust-us-privacy"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "US state privacy laws core for Laravel for Rust: sensitive data types and sold/targeted advertising/profiling flags on the privacy engine, the rules of 18 state laws, their strictest combination and the visitor's state"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-us-privacy"
+keywords = ["laravel", "privacy", "vcdpa", "state-privacy", "compliance"]
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
+laravel-rust-privacy = { git = "https://github.com/jeffersongoncalves/laravel-rust-privacy" }
+
+[dev-dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
